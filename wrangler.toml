@@ -1,4 +1,4 @@
-name = "svg-generator"
+name = "svg2"
 main = "server.js"
 compatibility_date = "2024-12-01"
 
