@@ -1,0 +1,17 @@
+{
+  "name": "svg-generator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple SVG generator worker for markdown images",
+  "main": "server.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@resvg/resvg-wasm": "^2.6.2"
+  },
+  "devDependencies": {
+    "wrangler": "^3.92.0"
+  }
+}
